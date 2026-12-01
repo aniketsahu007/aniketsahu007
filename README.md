@@ -91,15 +91,11 @@ Click to play a move with GitHub Issues + Actions.
 
 ---
 
-## 💬 My Dev Mantra
-
+### 💡 Daily Tech Quote
 <div align="center">
-
-> *"I don't just study AI — I build with it. Every project is a proof of concept for what's possible when curiosity meets code."*
->
-> **— Aniket Sahu**
-
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radium" alt="Daily Quote" />
 </div>
+
 
 ---
 
